@@ -1,0 +1,27 @@
+====================================================================
+                     SERVER LOG ANALYSIS REPORT                     
+====================================================================
+Generated at      : 2026-12-21 11:59:47
+Source file       : server.log
+Total lines       : 30
+Total words       : 223
+Total characters  : 1729
+--------------------------------------------------------------------
+SEVERITY BREAKDOWN
+--------------------------------------------------------------------
+  INFO      : 17
+  WARNING   : 7
+  ERROR     : 6
+--------------------------------------------------------------------
+TOP 5 MOST FREQUENT WORDS
+--------------------------------------------------------------------
+  1. payment              8 occurrence(s)
+  2. user                 7 occurrence(s)
+  3. request              7 occurrence(s)
+  4. database             6 occurrence(s)
+  5. service              5 occurrence(s)
+====================================================================
+Analysis complete. See audit.txt for the execution trail.
+
+Report written to : report.txt
+Audit appended to : audit.txt

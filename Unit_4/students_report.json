@@ -1,0 +1,100 @@
+{
+  "source": "students.csv",
+  "threshold": 75.0,
+  "overall_summary": {
+    "count": 16,
+    "mean": 71.69,
+    "min": 44.0,
+    "max": 92.0
+  },
+  "branch_summary": {
+    "CE": {
+      "count": 3,
+      "mean": 67.67,
+      "min": 55.0,
+      "max": 85.0
+    },
+    "CSE": {
+      "count": 4,
+      "mean": 78.0,
+      "min": 59.0,
+      "max": 92.0
+    },
+    "ECE": {
+      "count": 3,
+      "mean": 73.67,
+      "min": 68.0,
+      "max": 77.0
+    },
+    "EEE": {
+      "count": 3,
+      "mean": 72.0,
+      "min": 44.0,
+      "max": 91.0
+    },
+    "ME": {
+      "count": 3,
+      "mean": 65.0,
+      "min": 49.0,
+      "max": 82.0
+    }
+  },
+  "records": [
+    {
+      "ID": "S001",
+      "Name": "Aarav Sharma",
+      "Branch": "CSE",
+      "Score": 88.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S002",
+      "Name": "Diya Patel",
+      "Branch": "ECE",
+      "Score": 76.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S004",
+      "Name": "Meera Nair",
+      "Branch": "CSE",
+      "Score": 92.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S006",
+      "Name": "Ananya Rao",
+      "Branch": "EEE",
+      "Score": 81.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S010",
+      "Name": "Priya Desai",
+      "Branch": "CE",
+      "Score": 85.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S011",
+      "Name": "Reyansh Gupta",
+      "Branch": "EEE",
+      "Score": 91.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S013",
+      "Name": "Arjun Bhat",
+      "Branch": "ECE",
+      "Score": 77.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S014",
+      "Name": "Tara Kulkarni",
+      "Branch": "ME",
+      "Score": 82.0,
+      "Status": "Pass"
+    }
+  ]
+}

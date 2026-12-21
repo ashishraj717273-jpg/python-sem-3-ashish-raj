@@ -1,0 +1,31 @@
+========================================================================
+                      STRUCTURED DATA ETL PIPELINE                      
+========================================================================
+Source records          : 16
+Threshold               : 75.00
+Records meeting filter  : 8
+Overall mean score      : 71.69
+Overall min / max       : 44.00 / 92.00
+
+Branch summary:
+  CE     count=3   mean=67.67   min=55.00   max=85.00
+  CSE    count=4   mean=78.00   min=59.00   max=92.00
+  ECE    count=3   mean=73.67   min=68.00   max=77.00
+  EEE    count=3   mean=72.00   min=44.00   max=91.00
+  ME     count=3   mean=65.00   min=49.00   max=82.00
+
+Filtered records:
+  S001  Aarav Sharma      CSE    88.00  Pass
+  S002  Diya Patel        ECE    76.00  Pass
+  S004  Meera Nair        CSE    92.00  Pass
+  S006  Ananya Rao        EEE    81.00  Pass
+  S010  Priya Desai       CE     85.00  Pass
+  S011  Reyansh Gupta     EEE    91.00  Pass
+  S013  Arjun Bhat        ECE    77.00  Pass
+  S014  Tara Kulkarni     ME     82.00  Pass
+
+Files created:
+  students_filtered.csv
+  students_report.json
+  students_report.xml
+  students_report.html

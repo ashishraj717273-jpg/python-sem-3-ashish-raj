@@ -1,0 +1,66 @@
+How many students? 5
+
+Student 1 of 5
+  Roll number: 101
+  Name: Aarav Sharma
+  Marks for subject 1 (0-100): 88
+  Marks for subject 2 (0-100): 91
+  Marks for subject 3 (0-100): 79
+  Marks for subject 4 (0-100): 95
+
+Student 2 of 5
+  Roll number: 102
+  Name: Diya Patel
+  Marks for subject 1 (0-100): 76
+  Marks for subject 2 (0-100): 82
+  Marks for subject 3 (0-100): 68
+  Marks for subject 4 (0-100): 71
+
+Student 3 of 5
+  Roll number: 103
+  Name: Kabir Singh
+  Marks for subject 1 (0-100): 45
+  Marks for subject 2 (0-100): 52
+  Marks for subject 3 (0-100): 38
+  Marks for subject 4 (0-100): 49
+
+Student 4 of 5
+  Roll number: 104
+  Name: Meera Nair
+  Marks for subject 1 (0-100): 92
+  Marks for subject 2 (0-100): 89
+  Marks for subject 3 (0-100): 94
+  Marks for subject 4 (0-100): 90
+
+Student 5 of 5
+  Roll number: 105
+  Name: Rohan Das
+  Marks for subject 1 (0-100): 61
+  Marks for subject 2 (0-100): 58
+  Marks for subject 3 (0-100): 72
+  Marks for subject 4 (0-100): 65
+
+================================================================================================
+                             IMMUTABLE STUDENT GRADEBOOK ANALYTICS                              
+================================================================================================
+Rank  Roll    Name                        M1    M2    M3    M4   Total   Percent   Grade
+------------------------------------------------------------------------------------------------
+1     104     Meera Nair                  92    89    94    90     365    91.25%       A
+2     101     Aarav Sharma                88    91    79    95     353    88.25%       B
+3     102     Diya Patel                  76    82    68    71     297    74.25%       C
+4     105     Rohan Das                   61    58    72    65     256    64.00%       D
+5     103     Kabir Singh                 45    52    38    49     184    46.00%       F
+------------------------------------------------------------------------------------------------
+
+Class topper(s)      : Meera Nair (91.25%)
+Lowest scorer(s)     : Kabir Singh (46.00%)
+
+Subject-wise averages:
+  Subject 1: 72.40
+  Subject 2: 74.40
+  Subject 3: 70.20
+  Subject 4: 74.00
+
+Students passing all four subjects (>= 40): 4
+Ranked tuple of names: ('Meera Nair', 'Aarav Sharma', 'Diya Patel', 'Rohan Das', 'Kabir Singh')
+================================================================================================

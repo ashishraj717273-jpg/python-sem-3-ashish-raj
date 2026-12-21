@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<student-report threshold="75.00" source="students.csv">
+  <overall-summary>
+    <count>16</count>
+    <mean>71.69</mean>
+    <min>44.0</min>
+    <max>92.0</max>
+  </overall-summary>
+  <branch-summary>
+    <branch name="CE">
+      <count>3</count>
+      <mean>67.67</mean>
+      <min>55.0</min>
+      <max>85.0</max>
+    </branch>
+    <branch name="CSE">
+      <count>4</count>
+      <mean>78.0</mean>
+      <min>59.0</min>
+      <max>92.0</max>
+    </branch>
+    <branch name="ECE">
+      <count>3</count>
+      <mean>73.67</mean>
+      <min>68.0</min>
+      <max>77.0</max>
+    </branch>
+    <branch name="EEE">
+      <count>3</count>
+      <mean>72.0</mean>
+      <min>44.0</min>
+      <max>91.0</max>
+    </branch>
+    <branch name="ME">
+      <count>3</count>
+      <mean>65.0</mean>
+      <min>49.0</min>
+      <max>82.0</max>
+    </branch>
+  </branch-summary>
+  <records count="8">
+    <student id="S001" name="Aarav Sharma" branch="CSE" score="88.00" status="Pass" />
+    <student id="S002" name="Diya Patel" branch="ECE" score="76.00" status="Pass" />
+    <student id="S004" name="Meera Nair" branch="CSE" score="92.00" status="Pass" />
+    <student id="S006" name="Ananya Rao" branch="EEE" score="81.00" status="Pass" />
+    <student id="S010" name="Priya Desai" branch="CE" score="85.00" status="Pass" />
+    <student id="S011" name="Reyansh Gupta" branch="EEE" score="91.00" status="Pass" />
+    <student id="S013" name="Arjun Bhat" branch="ECE" score="77.00" status="Pass" />
+    <student id="S014" name="Tara Kulkarni" branch="ME" score="82.00" status="Pass" />
+  </records>
+</student-report>

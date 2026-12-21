@@ -1,0 +1,244 @@
+
+================ MULTI-ACCOUNT BANK ================
+1. Create account
+2. List accounts
+3. View account details and history
+4. Deposit money
+5. Withdraw money
+6. Transfer money
+7. Update bank interest rate
+8. Apply monthly interest
+9. Show bank statistics
+0. Exit
+====================================================
+
+Choose an option: 1
+New account number (ACC + 6-10 digits): ACC100001
+Account holder name: Aarav Sharma
+Initial deposit: 5000
+Account created: ACC100001 | Aarav Sharma         | Balance: Rs. 5,000.00
+
+================ MULTI-ACCOUNT BANK ================
+1. Create account
+2. List accounts
+3. View account details and history
+4. Deposit money
+5. Withdraw money
+6. Transfer money
+7. Update bank interest rate
+8. Apply monthly interest
+9. Show bank statistics
+0. Exit
+====================================================
+
+Choose an option: 1
+New account number (ACC + 6-10 digits): ACC100002
+Account holder name: Diya Patel
+Initial deposit: 2500
+Account created: ACC100002 | Diya Patel           | Balance: Rs. 2,500.00
+
+================ MULTI-ACCOUNT BANK ================
+1. Create account
+2. List accounts
+3. View account details and history
+4. Deposit money
+5. Withdraw money
+6. Transfer money
+7. Update bank interest rate
+8. Apply monthly interest
+9. Show bank statistics
+0. Exit
+====================================================
+
+Choose an option: 1
+New account number (ACC + 6-10 digits): 12345
+Invalid account number format.
+
+================ MULTI-ACCOUNT BANK ================
+1. Create account
+2. List accounts
+3. View account details and history
+4. Deposit money
+5. Withdraw money
+6. Transfer money
+7. Update bank interest rate
+8. Apply monthly interest
+9. Show bank statistics
+0. Exit
+====================================================
+
+Choose an option: 2
+
+All bank accounts:
+----------------------------------------------------------------
+ACC100001 | Aarav Sharma         | Balance: Rs. 5,000.00
+ACC100002 | Diya Patel           | Balance: Rs. 2,500.00
+----------------------------------------------------------------
+
+================ MULTI-ACCOUNT BANK ================
+1. Create account
+2. List accounts
+3. View account details and history
+4. Deposit money
+5. Withdraw money
+6. Transfer money
+7. Update bank interest rate
+8. Apply monthly interest
+9. Show bank statistics
+0. Exit
+====================================================
+
+Choose an option: 3
+Account number: ACC100001
+
+ACC100001 | Aarav Sharma         | Balance: Rs. 5,000.00
+Annual interest rate: 4.00%
+
+Transaction history for ACC100001 - Aarav Sharma
+Ref   Type                  Amount     Balance  Note
+----------------------------------------------------------------------------------------
+1     ACCOUNT OPENED       5000.00     5000.00  Initial deposit
+----------------------------------------------------------------------------------------
+
+================ MULTI-ACCOUNT BANK ================
+1. Create account
+2. List accounts
+3. View account details and history
+4. Deposit money
+5. Withdraw money
+6. Transfer money
+7. Update bank interest rate
+8. Apply monthly interest
+9. Show bank statistics
+0. Exit
+====================================================
+
+Choose an option: 4
+Account number: ACC100001
+Deposit amount: 1500
+Deposit successful. New balance: Rs. 6,500.00
+
+================ MULTI-ACCOUNT BANK ================
+1. Create account
+2. List accounts
+3. View account details and history
+4. Deposit money
+5. Withdraw money
+6. Transfer money
+7. Update bank interest rate
+8. Apply monthly interest
+9. Show bank statistics
+0. Exit
+====================================================
+
+Choose an option: 5
+Account number: ACC100001
+Withdrawal amount: 2000
+Withdrawal successful. New balance: Rs. 4,500.00
+
+================ MULTI-ACCOUNT BANK ================
+1. Create account
+2. List accounts
+3. View account details and history
+4. Deposit money
+5. Withdraw money
+6. Transfer money
+7. Update bank interest rate
+8. Apply monthly interest
+9. Show bank statistics
+0. Exit
+====================================================
+
+Choose an option: 5
+Account number: ACC100002
+Withdrawal amount: 99999
+Overdraft protection: available balance is Rs. 2,500.00.
+
+================ MULTI-ACCOUNT BANK ================
+1. Create account
+2. List accounts
+3. View account details and history
+4. Deposit money
+5. Withdraw money
+6. Transfer money
+7. Update bank interest rate
+8. Apply monthly interest
+9. Show bank statistics
+0. Exit
+====================================================
+
+Choose an option: 6
+Source account number: ACC100001
+Target account number: ACC100002
+Transfer amount: 1000
+Transfer successful. ACC100001 balance: Rs. 3,500.00; ACC100002 balance: Rs. 3,500.00
+
+================ MULTI-ACCOUNT BANK ================
+1. Create account
+2. List accounts
+3. View account details and history
+4. Deposit money
+5. Withdraw money
+6. Transfer money
+7. Update bank interest rate
+8. Apply monthly interest
+9. Show bank statistics
+0. Exit
+====================================================
+
+Choose an option: 7
+New annual interest rate (%) from 0 to 100: 5.5
+Interest rate updated to 5.50%.
+
+================ MULTI-ACCOUNT BANK ================
+1. Create account
+2. List accounts
+3. View account details and history
+4. Deposit money
+5. Withdraw money
+6. Transfer money
+7. Update bank interest rate
+8. Apply monthly interest
+9. Show bank statistics
+0. Exit
+====================================================
+
+Choose an option: 8
+Account number: ACC100001
+Monthly interest credited: Rs. 16.04. New balance: Rs. 3,516.04
+
+================ MULTI-ACCOUNT BANK ================
+1. Create account
+2. List accounts
+3. View account details and history
+4. Deposit money
+5. Withdraw money
+6. Transfer money
+7. Update bank interest rate
+8. Apply monthly interest
+9. Show bank statistics
+0. Exit
+====================================================
+
+Choose an option: 9
+
+Bank statistics
+  Total accounts      : 2
+  Bank interest rate  : 5.50% per annum
+  Total deposits held : Rs. 7,016.04
+
+================ MULTI-ACCOUNT BANK ================
+1. Create account
+2. List accounts
+3. View account details and history
+4. Deposit money
+5. Withdraw money
+6. Transfer money
+7. Update bank interest rate
+8. Apply monthly interest
+9. Show bank statistics
+0. Exit
+====================================================
+
+Choose an option: 0
+Thank you for banking with us. Goodbye!

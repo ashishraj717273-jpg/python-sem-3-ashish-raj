@@ -1,0 +1,23 @@
+[DEMO MODE] Running the recursive and functional utilities with sample data.
+First 10 Fibonacci terms: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]
+6! = 720
+Recursive sum of [4, 7, 2, 9] = 22
+Binary search for 12 in [2, 4, 7, 9, 12, 18]: index 4
+
+Default and keyword argument demonstration:
+  sum(10, 10) x 1 = 20
+  sum(10, 20) x 1 = 30
+  difference(10, 20) x 2 = -20
+
+Inside scope_demo():
+  local_operations (local scope)       = 1
+  TOTAL_OPERATIONS (global scope)     = 6
+After the call, global TOTAL_OPERATIONS = 6
+
+Filter/map pipeline on [-4, 3, 10, -1, 8, 7, 0, 12]
+  Cleaned  : [3, 10, 8, 7, 0, 12]
+  Evens    : [10, 8, 0, 12]
+  Discount : [9.0, 7.2, 0.0, 10.8]
+  Squares  : [100, 64, 0, 144]
+
+Total operations executed: 7

@@ -1,0 +1,506 @@
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 1
+ISBN (10 or 13 digits, hyphens allowed): 9780132350884
+Title: Clean Code
+Author: Robert C. Martin
+Number of copies: 2
+Book added successfully: Clean Code
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 1
+ISBN (10 or 13 digits, hyphens allowed): 9780201616224
+Title: The Pragmatic Programmer
+Author: Andrew Hunt
+Number of copies: 1
+Book added successfully: The Pragmatic Programmer
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 1
+ISBN (10 or 13 digits, hyphens allowed): 9781491912058
+Title: Python Data Science Handbook
+Author: Jake VanderPlas
+Number of copies: 1
+Book added successfully: Python Data Science Handbook
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 1
+ISBN (10 or 13 digits, hyphens allowed): 12345
+Title: Invalid Book
+Author: Unknown Author
+Number of copies: 1
+Error: '12345' is not a valid ISBN-10 or ISBN-13.
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 2
+Member ID: M001
+Member name: Aarav Sharma
+Member registered successfully: Aarav Sharma (M001)
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 2
+Member ID: M002
+Member name: Diya Patel
+Member registered successfully: Diya Patel (M002)
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 3
+Search by title or author: python
+
+Found 1 book(s):
+  9781491912058 | Python Data Science Handbook | Jake VanderPlas      | 1/1 available
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 4
+Member ID: M001
+Book ISBN: 9780132350884
+Issue day number: 1
+'Clean Code' issued to M001.
+  Issue day: 1 | Due day: 15
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 4
+Member ID: M001
+Book ISBN: 9781491912058
+Issue day number: 1
+'Python Data Science Handbook' issued to M001.
+  Issue day: 1 | Due day: 15
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 4
+Member ID: M001
+Book ISBN: 9780201616224
+Issue day number: 2
+Error: Aarav Sharma has reached the borrowing limit of 2 book(s).
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 4
+Member ID: M002
+Book ISBN: 9780201616224
+Issue day number: 2
+'The Pragmatic Programmer' issued to M002.
+  Issue day: 2 | Due day: 16
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 4
+Member ID: M002
+Book ISBN: 9781491912058
+Issue day number: 2
+Error: 'Python Data Science Handbook' is currently unavailable.
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 5
+Member ID: M001
+Book ISBN: 9780132350884
+Return day number: 10
+'Clean Code' returned by M001.
+  Return day: 10 | Late days: 0 | Fine: Rs. 0.00
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 5
+Member ID: M002
+Book ISBN: 9780201616224
+Return day number: 20
+'The Pragmatic Programmer' returned by M002.
+  Return day: 20 | Late days: 4 | Fine: Rs. 20.00
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 6
+Member ID: M002
+Outstanding fine for Diya Patel: Rs. 20.00
+Payment amount (press Enter to pay the full fine): 10
+Payment received. Remaining fine: Rs. 10.00
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 6
+Member ID: M002
+Outstanding fine for Diya Patel: Rs. 10.00
+Payment amount (press Enter to pay the full fine):
+Payment received. Remaining fine: Rs. 0.00
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 7
+
+Catalog (3 title(s)):
+--------------------------------------------------------------------------------------------
+9780132350884 | Clean Code                   | Robert C. Martin     | 2/2 available
+9780201616224 | The Pragmatic Programmer     | Andrew Hunt          | 1/1 available
+9781491912058 | Python Data Science Handbook | Jake VanderPlas      | 0/1 available
+--------------------------------------------------------------------------------------------
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 8
+
+Registered members (2):
+--------------------------------------------------------------------------------------------------------------
+M001 | Aarav Sharma         | Borrowed (1/2): 9781491912058 | Fine: Rs. 0.00
+M002 | Diya Patel           | Borrowed (0/2): None | Fine: Rs. 0.00
+--------------------------------------------------------------------------------------------------------------
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 11
+Current default loan period: 14 day(s)
+New default loan period (1-90 days): 21
+Default loan period updated to 21 day(s).
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 4
+Member ID: M002
+Book ISBN: 9780132350884
+Issue day number: 12
+'Clean Code' issued to M002.
+  Issue day: 12 | Due day: 33
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 9
+
+Active loans (2):
+--------------------------------------------------------------------------------------------
+M001    9781491912058   Python Data Science Handbook  issued day 1 | due day 15
+M002    9780132350884   Clean Code                    issued day 12 | due day 33
+--------------------------------------------------------------------------------------------
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 10
+
+Transaction log for Central Campus Library:
+   1. Book added: Clean Code (ISBN 9780132350884)
+   2. Book added: The Pragmatic Programmer (ISBN 9780201616224)
+   3. Book added: Python Data Science Handbook (ISBN 9781491912058)
+   4. Member registered: Aarav Sharma (M001)
+   5. Member registered: Diya Patel (M002)
+   6. Issued: 'Clean Code' to Aarav Sharma on day 1 (due day 15)
+   7. Issued: 'Python Data Science Handbook' to Aarav Sharma on day 1 (due day 15)
+   8. Issued: 'The Pragmatic Programmer' to Diya Patel on day 2 (due day 16)
+   9. Returned: 'Clean Code' by Aarav Sharma on day 10 | on time
+  10. Returned: 'The Pragmatic Programmer' by Diya Patel on day 20 | late by 4 day(s) | fine Rs. 20.00
+  11. Fine paid by Diya Patel: Rs. 10.00 (remaining Rs. 10.00)
+  12. Fine paid by Diya Patel: Rs. 10.00 (remaining Rs. 0.00)
+  13. Default loan period changed to 21 day(s)
+  14. Issued: 'Clean Code' to Diya Patel on day 12 (due day 33)
+
+================ LIBRARY MANAGEMENT SYSTEM ================
+1. Add book
+2. Register member
+3. Search books by title or author
+4. Issue book
+5. Return book
+6. Pay member fine
+7. View catalog
+8. View members
+9. View active loans
+10. View transaction log
+11. Change default loan days
+0. Exit
+==========================================================
+
+Choose an option: 0
+Thank you for using the library management system. Goodbye!

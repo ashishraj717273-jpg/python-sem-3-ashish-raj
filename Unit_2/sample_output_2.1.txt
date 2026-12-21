@@ -1,0 +1,53 @@
+[DEMO MODE] Using a sample cart and the built-in inventory.
+
+Current inventory:
+Code    Product                   Category           Price   Stock
+--------------------------------------------------------------------
+E101    Wireless Mouse            Electronics       799.00      12
+E102    LED Monitor               Electronics      9500.00       5
+E103    Mechanical Keyboard       Electronics      2499.00       8
+S201    Notebook Set              Stationery        120.00      40
+S202    Gel Pen Pack              Stationery         45.00      60
+F301    Office Chair              Furniture        4500.00       6
+G401    Rice Bag                  Grocery           550.00      20
+G402    Cooking Oil               Grocery           180.00      25
+--------------------------------------------------------------------
+
+Your cart:
+Code    Product                     Qty      Rate      Amount
+-------------------------------------------------------------
+E101    Wireless Mouse                2    799.00     1598.00
+E102    LED Monitor                   1   9500.00     9500.00
+S201    Notebook Set                  5    120.00      600.00
+G401    Rice Bag                      3    550.00     1650.00
+-------------------------------------------------------------
+Subtotal                                             13348.00
+
+Checkout for the demo customer:
+
+================================================================
+               RETAIL INVENTORY & BILLING SYSTEM                
+================================================================
+Invoice timestamp : 2026-12-21 11:59:47
+Customer          : Demo Customer
+----------------------------------------------------------------
+Item                        Qty      Rate      Amount
+----------------------------------------------------------------
+Wireless Mouse                2    799.00     1598.00
+LED Monitor                   1   9500.00     9500.00
+Notebook Set                  5    120.00      600.00
+Rice Bag                      3    550.00     1650.00
+----------------------------------------------------------------
+Subtotal                                                13348.00
+Discount                                          15%    2002.20
+Taxable amount                                          11345.80
+GST (18%)                                                2042.24
+GRAND TOTAL                                             13388.04
+----------------------------------------------------------------
+Unique categories : Electronics, Grocery, Stationery
+Promo categories  : Electronics, Stationery
+Loyalty points    : 134
+================================================================
+Thank you for shopping with us!
+
+Checkout completed at 2026-12-21 11:59:47

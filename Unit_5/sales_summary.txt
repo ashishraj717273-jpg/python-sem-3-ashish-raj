@@ -1,0 +1,99 @@
+==============================================================================
+                 END-TO-END SALES DATA CLEANING & AGGREGATION                 
+==============================================================================
+Source file                 : sales_transactions.csv
+Original shape              : 20 rows x 7 columns
+Duplicate rows removed      : 2
+Shape after cleaning        : 18 rows x 8 columns
+
+Missing values before cleaning:
+Order_ID      0
+Date          0
+Region        1
+Category      1
+Product       0
+Units_Sold    2
+Unit_Price    0
+
+Missing values after cleaning:
+Order_ID       0
+Date           0
+Region         0
+Category       0
+Product        0
+Units_Sold     0
+Unit_Price     0
+Total_Sales    0
+
+Cleaning decisions:
+  Numeric NaNs imputed with median: Units_Sold, Unit_Price
+  Categorical NaNs imputed with mode: Region, Category, Product
+  Exact duplicate rows were dropped before imputation.
+
+------------------------------------------------------------------------------
+FILTERED HIGH-VALUE TRANSACTIONS (Total_Sales >= 2000.00)
+------------------------------------------------------------------------------
+Filtered count: 13
+Order_ID       Date Region    Category      Product  Total_Sales
+ORD-1015 2026-01-28  South Electronics       Tablet      36000.0
+ORD-1007 2026-01-17   East   Furniture   Study Desk      13000.0
+ORD-1005 2026-01-12  North Electronics  LED Monitor       9500.0
+ORD-1002 2026-01-07  South   Furniture Office Chair       9000.0
+ORD-1012 2026-01-24   East Electronics       Webcam       5400.0
+ORD-1014 2026-01-27  North   Furniture    Bookshelf       5200.0
+ORD-1010 2026-01-21  North Electronics     Keyboard       4800.0
+ORD-1018 2026-01-31  North Electronics      Charger       4550.0
+
+------------------------------------------------------------------------------
+REGION-WISE GROUPED SUMMARY (groupby + agg)
+------------------------------------------------------------------------------
+        Transactions  Total_Sales  Average_Sale
+Region                                         
+South              4      47257.5      11814.38
+North              6      30847.0       5141.17
+East               4      22600.0       5650.00
+West               4       6145.0       1536.25
+
+------------------------------------------------------------------------------
+CATEGORY-WISE GROUPED SUMMARY (groupby + agg)
+------------------------------------------------------------------------------
+             Transactions  Total_Sales  Average_Sale
+Category                                            
+Electronics             7      67047.0       9578.14
+Furniture               3      27200.0       9066.67
+Grocery                 4       9290.0       2322.50
+Office                  4       3312.5        828.12
+
+------------------------------------------------------------------------------
+REGION x CATEGORY SUMMARY
+------------------------------------------------------------------------------
+                    Transactions  Total_Sales  Average_Sale
+Region Category                                            
+East   Electronics             1       5400.0        5400.0
+       Furniture               1      13000.0       13000.0
+       Grocery                 1       3000.0        3000.0
+       Office                  1       1200.0        1200.0
+North  Electronics             5      25647.0        5129.4
+       Furniture               1       5200.0        5200.0
+South  Electronics             1      36000.0       36000.0
+       Furniture               1       9000.0        9000.0
+       Grocery                 1       2100.0        2100.0
+       Office                  1        157.5         157.5
+West   Grocery                 2       4190.0        2095.0
+       Office                  2       1955.0         977.5
+
+------------------------------------------------------------------------------
+DESCRIPTIVE STATISTICS (describe)
+------------------------------------------------------------------------------
+       Units_Sold  Unit_Price  Total_Sales
+count       18.00       18.00        18.00
+mean         5.00     2896.33      5936.08
+std          3.98     4627.02      8237.20
+min          1.00       45.00       157.50
+25%          2.00      212.50      1605.00
+50%          3.50      724.50      3700.00
+75%          6.75     3925.00      5350.00
+max         15.00    18000.00     36000.00
+
+==============================================================================
+Report complete.

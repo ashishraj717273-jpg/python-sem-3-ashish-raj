@@ -1,0 +1,33 @@
+======================================================================
+                      STUDENT PERFORMANCE REPORT                      
+======================================================================
+Students analysed          : 24
+Class average percentage   : 74.93%
+Highest percentage         : 96.00% (Ishaan Verma)
+
+Subject-wise averages:
+  Math      : 74.92
+  Science   : 74.58
+  English   : 74.62
+  Computer  : 76.00
+  History   : 74.54
+
+Grade distribution:
+  Grade A: 4 student(s)
+  Grade B: 6 student(s)
+  Grade C: 5 student(s)
+  Grade D: 5 student(s)
+  Grade F: 4 student(s)
+
+Top 5 students by percentage:
+  1. Ishaan Verma        96.00%  Grade A
+  2. Aarav Sharma        92.20%  Grade A
+  3. Ananya Rao          91.80%  Grade A
+  4. Riya Chopra         90.00%  Grade A
+  5. Reyansh Gupta       89.20%  Grade B
+
+Charts saved:
+  subject_averages_bar.png
+  grade_distribution_pie.png
+  overall_percentage_histogram.png
+======================================================================

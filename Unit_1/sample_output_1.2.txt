@@ -1,0 +1,39 @@
+Enter a multi-word paragraph: Contact support@example.com or call +91 98765 43210. The new level of service is excellent! Madam asked for a radar check; visit www.example.com for details. This is a reliable and fast support experience.
+Enter a candidate password: Str0ng@Pass2026
+
+==============================================================================
+                   TEXT FORENSICS & PASSWORD POLICY REPORT                    
+==============================================================================
+
+[1] TEXT SUMMARY
+  Word count      : 32
+  Sentence count  : 4
+  Total characters: 205
+
+[2] CHARACTER BREAKDOWN
+  Uppercase letters   : 4
+  Lowercase letters   : 148
+  Digits              : 12
+  Spaces              : 31
+  Special symbols     : 10
+
+[3] PALINDROME WORDS
+  level, Madam, radar
+
+[4] REVERSED WORDS
+  tcatnoC moc.elpmaxe@troppus ro llac 19+ 56789 .01234 ehT wen level fo ecivres si !tnellecxe madaM deksa rof a radar ;kcehc tisiv moc.elpmaxe.www rof .sliated sihT si a elbailer dna tsaf troppus .ecneirepxe
+
+[5] MASKED PREVIEW
+  Contact s*****t@e*****e.com or call ********3210. The new level of service is excellent! Madam asked for a radar check; visit www.example.com for details. This is a reliable and fast support experience.
+  Emails masked: 1, phone numbers masked: 1
+  Password preview: St***********26
+
+[6] PASSWORD POLICY AUDIT
+  1. [PASS] Length is at least 10 characters
+  2. [PASS] Contains both uppercase and lowercase letters
+  3. [PASS] Contains at least one digit
+  4. [PASS] Contains at least one special symbol
+  5. [PASS] Contains no spaces
+
+  Strength score: 5/5 - Very Strong
+==============================================================================
